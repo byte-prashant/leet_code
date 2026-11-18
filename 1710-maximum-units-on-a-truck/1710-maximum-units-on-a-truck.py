@@ -1,22 +1,15 @@
 class Solution:
-    def maximumUnits(self, boxTypes: list[list[int]], truckSize: int) -> int:
-        boxTypes.sort(key = lambda x: x[1],reverse = True)
-        no_of_units_uploaded = 0
-        for no_of_boxex, no_of_units in boxTypes:
+    def maximumUnits(self, boxTypes: List[List[int]], truckSize: int) -> int:
+        boxTypes.sort(key=lambda x: x[1], reverse=True)
 
-            posssible_boxes = min(no_of_boxex,truckSize)
-            truckSize -= posssible_boxes
-            no_of_units_uploaded+= posssible_boxes*no_of_units
+        totalUnits = 0
 
-            if truckSize==0:
-                return  no_of_units_uploaded
+        for boxes, unitsPerBox in boxTypes:
+            take = min(boxes, truckSize)
+            totalUnits += take * unitsPerBox
+            truckSize -= take
 
-        return no_of_units_uploaded
+            if truckSize == 0:
+                break
 
-            
-               
-
-
-
-
-        
+        return totalUnits
