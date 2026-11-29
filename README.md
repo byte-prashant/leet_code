@@ -191,6 +191,7 @@ solutions to leet code problem
 | [2460-apply-operations-to-an-array](https://github.com/byte-prashant/leet_code/tree/master/2460-apply-operations-to-an-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/byte-prashant/leet_code/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2478-longest-nice-subarray](https://github.com/byte-prashant/leet_code/tree/master/2478-longest-nice-subarray) |
+| [2498-frog-jump-ii](https://github.com/byte-prashant/leet_code/tree/master/2498-frog-jump-ii) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/byte-prashant/leet_code/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/byte-prashant/leet_code/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
@@ -552,6 +553,7 @@ solutions to leet code problem
 | [1838-frequency-of-the-most-frequent-element](https://github.com/byte-prashant/leet_code/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/byte-prashant/leet_code/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/byte-prashant/leet_code/tree/master/2226-maximum-candies-allocated-to-k-children) |
+| [2498-frog-jump-ii](https://github.com/byte-prashant/leet_code/tree/master/2498-frog-jump-ii) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 ## Greedy
 |  |
@@ -584,6 +586,7 @@ solutions to leet code problem
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/byte-prashant/leet_code/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/byte-prashant/leet_code/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/byte-prashant/leet_code/tree/master/2410-maximum-matching-of-players-with-trainers) |
+| [2498-frog-jump-ii](https://github.com/byte-prashant/leet_code/tree/master/2498-frog-jump-ii) |
 | [2591-distribute-money-to-maximum-children](https://github.com/byte-prashant/leet_code/tree/master/2591-distribute-money-to-maximum-children) |
 | [2938-separate-black-and-white-balls](https://github.com/byte-prashant/leet_code/tree/master/2938-separate-black-and-white-balls) |
 | [3638-maximum-balanced-shipments](https://github.com/byte-prashant/leet_code/tree/master/3638-maximum-balanced-shipments) |
