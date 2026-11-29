@@ -23,3 +23,17 @@ class Solution:
                 return len(t[index:])
         return 0
         
+class Solution:
+    def appendCharacters(self, s: str, t: str) -> int:
+
+        if t in s:
+            return 0
+
+        matches = 0
+
+        for elem in s:
+
+            if t[matches] == elem:
+                matches += 1
+
+        return len(t)-matches
