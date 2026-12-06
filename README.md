@@ -203,6 +203,7 @@ solutions to leet code problem
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2788-split-strings-by-separator](https://github.com/byte-prashant/leet_code/tree/master/2788-split-strings-by-separator) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/byte-prashant/leet_code/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3101-count-alternating-subarrays](https://github.com/byte-prashant/leet_code/tree/master/3101-count-alternating-subarrays) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/byte-prashant/leet_code/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 | [3638-maximum-balanced-shipments](https://github.com/byte-prashant/leet_code/tree/master/3638-maximum-balanced-shipments) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/byte-prashant/leet_code/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -455,6 +456,7 @@ solutions to leet code problem
 | [2348-number-of-zero-filled-subarrays](https://github.com/byte-prashant/leet_code/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/byte-prashant/leet_code/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2591-distribute-money-to-maximum-children](https://github.com/byte-prashant/leet_code/tree/master/2591-distribute-money-to-maximum-children) |
+| [3101-count-alternating-subarrays](https://github.com/byte-prashant/leet_code/tree/master/3101-count-alternating-subarrays) |
 ## Hash Table
 |  |
 | ------- |
