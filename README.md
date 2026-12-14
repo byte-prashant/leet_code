@@ -205,6 +205,7 @@ solutions to leet code problem
 | [2537-count-the-number-of-good-subarrays](https://github.com/byte-prashant/leet_code/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/byte-prashant/leet_code/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/byte-prashant/leet_code/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/byte-prashant/leet_code/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2788-split-strings-by-separator](https://github.com/byte-prashant/leet_code/tree/master/2788-split-strings-by-separator) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/byte-prashant/leet_code/tree/master/3005-count-elements-with-maximum-frequency) |
@@ -463,6 +464,7 @@ solutions to leet code problem
 | [2348-number-of-zero-filled-subarrays](https://github.com/byte-prashant/leet_code/tree/master/2348-number-of-zero-filled-subarrays) |
 | [2366-minimum-replacements-to-sort-the-array](https://github.com/byte-prashant/leet_code/tree/master/2366-minimum-replacements-to-sort-the-array) |
 | [2591-distribute-money-to-maximum-children](https://github.com/byte-prashant/leet_code/tree/master/2591-distribute-money-to-maximum-children) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/byte-prashant/leet_code/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3101-count-alternating-subarrays](https://github.com/byte-prashant/leet_code/tree/master/3101-count-alternating-subarrays) |
 ## Hash Table
 |  |
@@ -796,6 +798,7 @@ solutions to leet code problem
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/byte-prashant/leet_code/tree/master/1586-longest-subarray-of-1s-after-deleting-one-element) |
 | [2050-parallel-courses-iii](https://github.com/byte-prashant/leet_code/tree/master/2050-parallel-courses-iii) |
 | [2063-vowels-of-all-substrings](https://github.com/byte-prashant/leet_code/tree/master/2063-vowels-of-all-substrings) |
+| [2750-ways-to-split-array-into-good-subarrays](https://github.com/byte-prashant/leet_code/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [3638-maximum-balanced-shipments](https://github.com/byte-prashant/leet_code/tree/master/3638-maximum-balanced-shipments) |
 ## Design
 |  |
