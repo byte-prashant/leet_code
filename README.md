@@ -211,6 +211,7 @@ solutions to leet code problem
 | [2750-ways-to-split-array-into-good-subarrays](https://github.com/byte-prashant/leet_code/tree/master/2750-ways-to-split-array-into-good-subarrays) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2788-split-strings-by-separator](https://github.com/byte-prashant/leet_code/tree/master/2788-split-strings-by-separator) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/byte-prashant/leet_code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/byte-prashant/leet_code/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3101-count-alternating-subarrays](https://github.com/byte-prashant/leet_code/tree/master/3101-count-alternating-subarrays) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/byte-prashant/leet_code/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
@@ -264,6 +265,7 @@ solutions to leet code problem
 | [2460-apply-operations-to-an-array](https://github.com/byte-prashant/leet_code/tree/master/2460-apply-operations-to-an-array) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/byte-prashant/leet_code/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/byte-prashant/leet_code/tree/master/2563-count-the-number-of-fair-pairs) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/byte-prashant/leet_code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [2938-separate-black-and-white-balls](https://github.com/byte-prashant/leet_code/tree/master/2938-separate-black-and-white-balls) |
 ## Sorting
 |  |
@@ -316,6 +318,7 @@ solutions to leet code problem
 | [2545-sort-the-students-by-their-kth-score](https://github.com/byte-prashant/leet_code/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/byte-prashant/leet_code/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/byte-prashant/leet_code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/byte-prashant/leet_code/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## String
 |  |
@@ -622,6 +625,7 @@ solutions to leet code problem
 | [2498-frog-jump-ii](https://github.com/byte-prashant/leet_code/tree/master/2498-frog-jump-ii) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/byte-prashant/leet_code/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/byte-prashant/leet_code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Greedy
 |  |
 | ------- |
