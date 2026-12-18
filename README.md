@@ -366,6 +366,7 @@ solutions to leet code problem
 | [0451-sort-characters-by-frequency](https://github.com/byte-prashant/leet_code/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/byte-prashant/leet_code/tree/master/0459-repeated-substring-pattern) |
 | [0474-ones-and-zeroes](https://github.com/byte-prashant/leet_code/tree/master/0474-ones-and-zeroes) |
+| [0521-longest-uncommon-subsequence-i](https://github.com/byte-prashant/leet_code/tree/master/0521-longest-uncommon-subsequence-i) |
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/byte-prashant/leet_code/tree/master/0524-longest-word-in-dictionary-through-deleting) |
 | [0567-permutation-in-string](https://github.com/byte-prashant/leet_code/tree/master/0567-permutation-in-string) |
 | [0583-delete-operation-for-two-strings](https://github.com/byte-prashant/leet_code/tree/master/0583-delete-operation-for-two-strings) |
