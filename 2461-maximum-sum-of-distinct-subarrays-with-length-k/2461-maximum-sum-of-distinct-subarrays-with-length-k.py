@@ -106,8 +106,31 @@ class Solution:
                 pos[nums[i]] = i
             return res
 
+        def sol4(k):
+            response = 0
+            cur_sum = 0
+            left = 0
+            window = {}
+            for right in range(len(nums)):
+                cur_sum+=nums[right]
+                if right>=k:
+                    cur_sum-=nums[right-k]
+                    #window[nums[right-k]-=1
 
-        return sol3(k)
+                if nums[right]  in window:
+                    left = max(left, window[nums[right]]+1)
+                # left<right-k
+                if right-left+1>=k:
+                    response = max(response, cur_sum)
+                window[nums[right]] = right
+            return response
+                
+
+
+
+
+
+        return sol4(k)
 
         
 
