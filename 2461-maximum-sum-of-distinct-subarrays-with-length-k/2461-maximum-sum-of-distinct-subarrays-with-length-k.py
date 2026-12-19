@@ -120,7 +120,14 @@ class Solution:
                 if nums[right]  in window:
                     left = max(left, window[nums[right]]+1)
                 # left<right-k
-                if right-left+1>=k:
+
+                
+                # atleast k
+                # if right-left+1>=k:
+                #     response = max(response, cur_sum)
+                #exact k
+                left = max(left, right - k + 1)
+                if right-left+1==k:
                     response = max(response, cur_sum)
                 window[nums[right]] = right
             return response
