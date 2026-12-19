@@ -132,6 +132,7 @@ solutions to leet code problem
 | [0752-open-the-lock](https://github.com/byte-prashant/leet_code/tree/master/0752-open-the-lock) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/byte-prashant/leet_code/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/byte-prashant/leet_code/tree/master/0769-max-chunks-to-make-sorted) |
+| [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
 | [0867-transpose-matrix](https://github.com/byte-prashant/leet_code/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/byte-prashant/leet_code/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/byte-prashant/leet_code/tree/master/0881-boats-to-save-people) |
@@ -297,6 +298,7 @@ solutions to leet code problem
 | [0726-number-of-atoms](https://github.com/byte-prashant/leet_code/tree/master/0726-number-of-atoms) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/byte-prashant/leet_code/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/byte-prashant/leet_code/tree/master/0769-max-chunks-to-make-sorted) |
+| [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
 | [0881-boats-to-save-people](https://github.com/byte-prashant/leet_code/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/byte-prashant/leet_code/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/byte-prashant/leet_code/tree/master/0922-sort-array-by-parity-ii) |
@@ -380,6 +382,7 @@ solutions to leet code problem
 | [0726-number-of-atoms](https://github.com/byte-prashant/leet_code/tree/master/0726-number-of-atoms) |
 | [0727-minimum-window-subsequence](https://github.com/byte-prashant/leet_code/tree/master/0727-minimum-window-subsequence) |
 | [0752-open-the-lock](https://github.com/byte-prashant/leet_code/tree/master/0752-open-the-lock) |
+| [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/byte-prashant/leet_code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/byte-prashant/leet_code/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1143-longest-common-subsequence](https://github.com/byte-prashant/leet_code/tree/master/1143-longest-common-subsequence) |
@@ -518,6 +521,7 @@ solutions to leet code problem
 | [0721-accounts-merge](https://github.com/byte-prashant/leet_code/tree/master/0721-accounts-merge) |
 | [0726-number-of-atoms](https://github.com/byte-prashant/leet_code/tree/master/0726-number-of-atoms) |
 | [0752-open-the-lock](https://github.com/byte-prashant/leet_code/tree/master/0752-open-the-lock) |
+| [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
 | [0930-binary-subarrays-with-sum](https://github.com/byte-prashant/leet_code/tree/master/0930-binary-subarrays-with-sum) |
 | [0940-fruit-into-baskets](https://github.com/byte-prashant/leet_code/tree/master/0940-fruit-into-baskets) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/byte-prashant/leet_code/tree/master/0947-most-stones-removed-with-same-row-or-column) |
@@ -618,6 +622,7 @@ solutions to leet code problem
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/byte-prashant/leet_code/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/byte-prashant/leet_code/tree/master/0410-split-array-largest-sum) |
 | [0456-132-pattern](https://github.com/byte-prashant/leet_code/tree/master/0456-132-pattern) |
+| [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
 | [0875-koko-eating-bananas](https://github.com/byte-prashant/leet_code/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/byte-prashant/leet_code/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/byte-prashant/leet_code/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -813,6 +818,7 @@ solutions to leet code problem
 | [0727-minimum-window-subsequence](https://github.com/byte-prashant/leet_code/tree/master/0727-minimum-window-subsequence) |
 | [0746-min-cost-climbing-stairs](https://github.com/byte-prashant/leet_code/tree/master/0746-min-cost-climbing-stairs) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/byte-prashant/leet_code/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
 | [0907-sum-of-subarray-minimums](https://github.com/byte-prashant/leet_code/tree/master/0907-sum-of-subarray-minimums) |
 | [1143-longest-common-subsequence](https://github.com/byte-prashant/leet_code/tree/master/1143-longest-common-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/byte-prashant/leet_code/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -904,6 +910,7 @@ solutions to leet code problem
 | [0139-word-break](https://github.com/byte-prashant/leet_code/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/byte-prashant/leet_code/tree/master/0140-word-break-ii) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/byte-prashant/leet_code/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
 ## Merge Sort
 |  |
 | ------- |
