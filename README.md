@@ -214,6 +214,7 @@ solutions to leet code problem
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2788-split-strings-by-separator](https://github.com/byte-prashant/leet_code/tree/master/2788-split-strings-by-separator) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/byte-prashant/leet_code/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/byte-prashant/leet_code/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/byte-prashant/leet_code/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3101-count-alternating-subarrays](https://github.com/byte-prashant/leet_code/tree/master/3101-count-alternating-subarrays) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/byte-prashant/leet_code/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
@@ -590,6 +591,7 @@ solutions to leet code problem
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/byte-prashant/leet_code/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2779-maximum-beauty-of-an-array-after-applying-operation](https://github.com/byte-prashant/leet_code/tree/master/2779-maximum-beauty-of-an-array-after-applying-operation) |
 | [2890-count-substrings-without-repeating-character](https://github.com/byte-prashant/leet_code/tree/master/2890-count-substrings-without-repeating-character) |
+| [2962-count-subarrays-where-max-element-appears-at-least-k-times](https://github.com/byte-prashant/leet_code/tree/master/2962-count-subarrays-where-max-element-appears-at-least-k-times) |
 ## Recursion
 |  |
 | ------- |
