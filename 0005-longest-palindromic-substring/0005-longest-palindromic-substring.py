@@ -84,9 +84,38 @@ class Solution:
 
 
 
+    from functools import lru_cache
 
+class Solutionn:
+    def longestPalindrome(self, s: str) -> str:
 
+        @lru_cache(None)
+        def sol(i, j):
 
-        
+            if i > j:
+                return 0, (), True
 
-        
+            if i == j:
+                return 1, (i, j), True
+
+            if s[i] == s[j]:
+
+                l2, pos2, is_pal = sol(i+1, j-1)
+
+                if is_pal:
+                    return l2 + 2, (i, j), True
+
+            l1, pos1, _ = sol(i+1, j)
+            l2, pos2, _ = sol(i, j-1)
+
+            if l1 >= l2:
+                return l1, pos1, False
+
+            return l2, pos2, False
+
+        if not s:
+            return ""
+
+        ans, pos, _ = sol(0, len(s)-1)
+
+        return s[pos[0]:pos[1]+1]
