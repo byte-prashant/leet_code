@@ -139,6 +139,7 @@ solutions to leet code problem
 | [0885-spiral-matrix-iii](https://github.com/byte-prashant/leet_code/tree/master/0885-spiral-matrix-iii) |
 | [0905-sort-array-by-parity](https://github.com/byte-prashant/leet_code/tree/master/0905-sort-array-by-parity) |
 | [0907-sum-of-subarray-minimums](https://github.com/byte-prashant/leet_code/tree/master/0907-sum-of-subarray-minimums) |
+| [0916-word-subsets](https://github.com/byte-prashant/leet_code/tree/master/0916-word-subsets) |
 | [0922-sort-array-by-parity-ii](https://github.com/byte-prashant/leet_code/tree/master/0922-sort-array-by-parity-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/byte-prashant/leet_code/tree/master/0930-binary-subarrays-with-sum) |
 | [0940-fruit-into-baskets](https://github.com/byte-prashant/leet_code/tree/master/0940-fruit-into-baskets) |
@@ -384,6 +385,7 @@ solutions to leet code problem
 | [0727-minimum-window-subsequence](https://github.com/byte-prashant/leet_code/tree/master/0727-minimum-window-subsequence) |
 | [0752-open-the-lock](https://github.com/byte-prashant/leet_code/tree/master/0752-open-the-lock) |
 | [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
+| [0916-word-subsets](https://github.com/byte-prashant/leet_code/tree/master/0916-word-subsets) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/byte-prashant/leet_code/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/byte-prashant/leet_code/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1143-longest-common-subsequence](https://github.com/byte-prashant/leet_code/tree/master/1143-longest-common-subsequence) |
@@ -523,6 +525,7 @@ solutions to leet code problem
 | [0726-number-of-atoms](https://github.com/byte-prashant/leet_code/tree/master/0726-number-of-atoms) |
 | [0752-open-the-lock](https://github.com/byte-prashant/leet_code/tree/master/0752-open-the-lock) |
 | [0792-number-of-matching-subsequences](https://github.com/byte-prashant/leet_code/tree/master/0792-number-of-matching-subsequences) |
+| [0916-word-subsets](https://github.com/byte-prashant/leet_code/tree/master/0916-word-subsets) |
 | [0930-binary-subarrays-with-sum](https://github.com/byte-prashant/leet_code/tree/master/0930-binary-subarrays-with-sum) |
 | [0940-fruit-into-baskets](https://github.com/byte-prashant/leet_code/tree/master/0940-fruit-into-baskets) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/byte-prashant/leet_code/tree/master/0947-most-stones-removed-with-same-row-or-column) |
