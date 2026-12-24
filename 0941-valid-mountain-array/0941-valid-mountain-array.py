@@ -13,8 +13,8 @@ class Solution:
 
                 if  lst_val < val:
                     up = 1
-                elif lst_val == val:
-                    up = 0
+                elif lst_val ==val:
+                    up =0
                 else:
                     if up == 1:
                         up = 2 
@@ -35,26 +35,48 @@ class Solution:
         
 
 
-    
-                 
 class Solution:
     def validMountainArray(self, arr: List[int]) -> bool:
         n = len(arr)
         i = 0
 
-        # 1. Climb up
+       
         while i+1 < n and arr[i] < arr[i+1]:
             i += 1
 
-        # 2. Peak check: Peak can't be first or last element
+  
         if i == 0 or i == n-1:
             return False
 
-        # 3. Climb down
+
         while i+1 < n and arr[i] > arr[i+1]:
             i += 1
 
-        # 4. If we reached the end, it's a mountain
         return i == n-1
+
+class Solution:
+    def validMountainArray(self, arr: list[int]) -> bool:
+        n = len(arr)
+
+        if n < 3 or arr[0] >= arr[1]:
+            return False
+
+        decreasing = False
+
+        for i in range(1, n):
+
+            if arr[i] == arr[i - 1]:
+                return False
+
+            if arr[i] < arr[i - 1]:
+                decreasing = True
+
+            elif decreasing:
+                return False
+
+        return decreasing
+                
+                 
+
 
         
