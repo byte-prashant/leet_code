@@ -181,6 +181,7 @@ solutions to leet code problem
 | [1898-maximum-number-of-removable-characters](https://github.com/byte-prashant/leet_code/tree/master/1898-maximum-number-of-removable-characters) |
 | [1921-eliminate-maximum-number-of-monsters](https://github.com/byte-prashant/leet_code/tree/master/1921-eliminate-maximum-number-of-monsters) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/byte-prashant/leet_code/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/byte-prashant/leet_code/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/byte-prashant/leet_code/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2050-parallel-courses-iii](https://github.com/byte-prashant/leet_code/tree/master/2050-parallel-courses-iii) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/byte-prashant/leet_code/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -638,6 +639,7 @@ solutions to leet code problem
 | [1838-frequency-of-the-most-frequent-element](https://github.com/byte-prashant/leet_code/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/byte-prashant/leet_code/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [1898-maximum-number-of-removable-characters](https://github.com/byte-prashant/leet_code/tree/master/1898-maximum-number-of-removable-characters) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/byte-prashant/leet_code/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/byte-prashant/leet_code/tree/master/2226-maximum-candies-allocated-to-k-children) |
 | [2498-frog-jump-ii](https://github.com/byte-prashant/leet_code/tree/master/2498-frog-jump-ii) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/byte-prashant/leet_code/tree/master/2563-count-the-number-of-fair-pairs) |
@@ -885,6 +887,7 @@ solutions to leet code problem
 | [0315-count-of-smaller-numbers-after-self](https://github.com/byte-prashant/leet_code/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0327-count-of-range-sum](https://github.com/byte-prashant/leet_code/tree/master/0327-count-of-range-sum) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/byte-prashant/leet_code/tree/master/0673-number-of-longest-increasing-subsequence) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/byte-prashant/leet_code/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 ## Segment Tree
 |  |
 | ------- |
@@ -1194,6 +1197,7 @@ solutions to leet code problem
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/byte-prashant/leet_code/tree/master/0300-longest-increasing-subsequence) |
 | [0334-increasing-triplet-subsequence](https://github.com/byte-prashant/leet_code/tree/master/0334-increasing-triplet-subsequence) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/byte-prashant/leet_code/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 ## Bracket Sequences
 |  |
 | ------- |
