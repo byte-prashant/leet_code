@@ -25,6 +25,8 @@ class Solution:
         print(dp)
         return ans
 
+
+
 class Solution:
     def distinctSubseqII(self, s: str) -> int:
 
@@ -39,7 +41,35 @@ class Solution:
 
         return (dp[-1] - 1) % (10**9 + 7)
             
+class Solution:
+    def distinctSubseqII(self, s: str) -> int:
+        import sys
 
+        sys.setrecursionlimit(max(sys.getrecursionlimit(), len(s) + 100))
+        MOD = 10**9 + 7
+        dp = {}
+
+        def sol(pos):
+            if pos == len(s):
+                return 1
+            if pos in dp:
+                return dp[pos]
+
+            ans = 1  # One choice is to stop extending the current subsequence.
+            seen = set()
+
+            for index in range(pos, len(s)):
+                ch = s[index]
+                if ch in seen:
+                    continue
+
+                seen.add(ch)
+                ans += sol(index + 1)
+
+            dp[pos] = ans % MOD
+            return dp[pos]
+
+        return (sol(0) - 1) % MOD  # Exclude the empty subsequence.
             
 
         
