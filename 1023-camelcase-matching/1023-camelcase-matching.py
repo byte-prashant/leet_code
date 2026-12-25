@@ -21,3 +21,22 @@ class Solution:
             ans.append(count == len(pattern))
 
         return ans
+
+
+class Solution:
+    def camelMatch(self, queries: list[str], pattern: str) -> list[bool]:
+
+        def is_match(query):
+            pos = 0
+
+            for ch in query:
+
+                if pos < len(pattern) and ch == pattern[pos]:
+                    pos += 1
+
+                elif ch.isupper():
+                    return False
+
+            return pos == len(pattern)
+
+        return [is_match(query) for query in queries]
